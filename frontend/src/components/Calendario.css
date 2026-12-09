@@ -1,0 +1,229 @@
+
+/* CALENDARIO AROMA DE LUNA */
+
+.calendario-contenedor {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  font-family: inherit;
+}
+
+/* CAMPO DE FECHA */
+.calendario-contenedor .calendario-campo {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #fffaff;
+  color: #563364;
+  border: 1px solid #d8b8e8;
+  border-radius: 12px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.calendario-contenedor .calendario-campo:hover {
+  border-color: #a16abd;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.18);
+}
+
+.calendario-icono {
+  color: #9160a8;
+  font-size: 21px;
+}
+
+/* PANEL */
+.calendario-contenedor .calendario-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  z-index: 9999;
+
+  box-sizing: border-box;
+  width: 310px;
+  max-width: min(310px, calc(100vw - 30px));
+  padding: 15px;
+
+  background: #fffaff;
+  border: 1px solid #dfc5eb;
+  border-radius: 18px;
+
+  box-shadow: 0 12px 30px rgba(86, 51, 100, 0.16);
+}
+
+/* ENCABEZADO */
+.calendario-contenedor .calendario-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin: -15px -15px 15px;
+  padding: 17px 15px;
+
+  background: linear-gradient(135deg, #704781, #a16abd);
+  color: white;
+  border-radius: 17px 17px 0 0;
+}
+
+.calendario-contenedor .calendario-encabezado div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.calendario-contenedor .calendario-encabezado strong {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.calendario-contenedor .calendario-encabezado span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #f1e4f7;
+}
+
+.calendario-contenedor .calendario-encabezado button {
+  all: unset;
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 9px;
+  background: rgba(255,255,255,0.17);
+  color: white;
+
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.calendario-contenedor .calendario-encabezado button:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* DÍAS DE LA SEMANA */
+.calendario-contenedor .calendario-dias-semana,
+.calendario-contenedor .calendario-dias {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  width: 100%;
+  text-align: center;
+}
+
+.calendario-contenedor .calendario-dias-semana {
+  margin-bottom: 8px;
+}
+
+.calendario-contenedor .calendario-dias-semana span {
+  display: block;
+  padding: 7px 0;
+  color: #9160a8;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* NÚMEROS */
+.calendario-contenedor .calendario-dias button {
+  all: unset;
+  box-sizing: border-box;
+
+  width: 32px;
+  height: 32px;
+  min-width: 0;
+  margin: auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 10px;
+  background: transparent;
+  color: #563364;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calendario-contenedor .calendario-dias button:hover {
+  background: #f0e3f7;
+  color: #704781;
+}
+
+/* FECHA ACTUAL */
+.calendario-contenedor .calendario-dias button.es-hoy {
+  border: 1px solid #b77bd1;
+  color: #704781;
+  font-weight: 700;
+}
+
+/* FECHA SELECCIONADA */
+.calendario-contenedor .calendario-dias button.seleccionado {
+  background: #704781;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 3px 8px rgba(112, 71, 129, 0.22);
+}
+
+/* PIE */
+.calendario-contenedor .calendario-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #eadcf0;
+}
+
+.calendario-contenedor .calendario-pie button {
+  all: unset;
+  box-sizing: border-box;
+
+  padding: 9px 15px;
+  border-radius: 9px;
+
+  background: #f0e3f7;
+  color: #704781;
+
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.calendario-contenedor .calendario-pie button:first-child {
+  background: #704781;
+  color: white;
+}
+
+.calendario-contenedor .calendario-pie button:hover {
+  opacity: 0.85;
+}
+
+/* CELULARES */
+@media (max-width: 400px) {
+  .calendario-contenedor .calendario-panel {
+    width: min(310px, calc(100vw - 30px));
+  }
+}

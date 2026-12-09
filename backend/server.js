@@ -7,7 +7,9 @@ const mysql = require("mysql2/promise");
 
 const app = express();
 
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({
+  origin: ["http://localhost:5173", "https://aromadeluna.netlify.app"]
+}));
 app.use(express.json());
 
 const db = mysql.createPool({

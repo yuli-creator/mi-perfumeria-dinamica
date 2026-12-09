@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import Calendario from "../components/Calendario";
 
-const API = "https://mi-perfumeria-dinamica.onrender.com";
+const API = "https://mi-perfumeria-dinamica.onrender.com/api";
 
 export default function Administracion() {
   const [pestana, setPestana] = useState("productos");

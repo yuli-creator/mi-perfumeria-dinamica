@@ -6145,3 +6145,225 @@ table {
     right: 18px;
   }
 }
+
+/* Ajustes compactos para los controles de Administración */
+.admin-busqueda {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+}
+
+.admin-formulario input {
+  min-width: 0;
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 12px;
+}
+
+.admin-busqueda-form button,
+.admin-botones-formulario button,
+.admin-acciones button {
+  white-space: nowrap;
+}
+
+.admin-btn-buscar,
+.admin-btn-limpiar {
+  padding: 10px 16px;
+}
+
+.admin-botones-formulario button {
+  padding: 10px 18px;
+}
+
+.admin-tabla {
+  table-layout: fixed;
+}
+
+.admin-tabla th:nth-child(1) { width: 7%; }
+.admin-tabla th:nth-child(2) { width: 18%; }
+.admin-tabla th:nth-child(3) { width: 24%; }
+.admin-tabla th:nth-child(4) { width: 15%; }
+.admin-tabla th:nth-child(5) { width: 17%; }
+.admin-tabla th:nth-child(6) { width: 19%; }
+
+@media (max-width: 700px) {
+  .admin-contenido {
+    padding: 24px 14px;
+  }
+
+  .admin-titulo-seccion {
+    margin: 26px 0 18px;
+    font-size: 20px;
+  }
+
+  .admin-buscador-contenedor {
+    padding: 16px 12px;
+  }
+
+  .admin-opciones-busqueda {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .admin-opciones-busqueda button {
+    min-width: 0;
+    padding: 9px 6px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .admin-busqueda-form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .admin-busqueda-form .admin-busqueda {
+    flex: 1 0 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+  }
+
+  .admin-busqueda-form button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .admin-formulario-contenedor {
+    padding: 18px 14px;
+  }
+
+  .admin-formulario-contenedor h3 {
+    margin-bottom: 18px;
+  }
+
+  .admin-formulario {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 11px;
+    padding: 0;
+  }
+
+  .admin-formulario input {
+    width: 100%;
+    min-height: 42px;
+  }
+
+  .admin-formulario .calendario-contenedor .calendario-campo {
+    min-height: 42px;
+    padding: 10px 12px;
+  }
+
+  .admin-botones-formulario {
+    gap: 8px;
+    margin-top: 2px;
+  }
+
+  .admin-botones-formulario button {
+    flex: 1 1 125px;
+    width: auto;
+    min-width: 0;
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  .admin-tabla-contenedor {
+    overflow: visible;
+    border: 0;
+  }
+
+  .admin-tabla,
+  .admin-tabla tbody {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-tabla thead {
+    display: none;
+  }
+
+  .admin-tabla tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    padding: 7px 12px;
+    border: 1px solid #e1cce9;
+    border-radius: 12px;
+    background: #fffaff;
+    box-shadow: 0 3px 10px rgba(86, 51, 100, 0.07);
+  }
+
+  .admin-tabla tbody tr:nth-child(even) {
+    background: #f8f2fa;
+  }
+
+  .admin-tabla td {
+    display: grid;
+    grid-template-columns: minmax(6rem, 0.4fr) minmax(0, 1fr);
+    gap: 8px;
+    padding: 9px 2px;
+    text-align: left;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    border-bottom: 1px solid #eadcf0;
+  }
+
+  .admin-tabla td::before {
+    color: #704781;
+    font-weight: 600;
+  }
+
+  .admin-tabla td:nth-child(1)::before { content: "ID"; }
+  .admin-tabla td:nth-child(2)::before { content: "Nombre / Marca"; }
+  .admin-tabla td:nth-child(3)::before { content: "Aroma / Correo"; }
+  .admin-tabla td:nth-child(4)::before { content: "Tamaño / Teléfono"; }
+  .admin-tabla td:nth-child(5)::before { content: "Precio / Fecha"; }
+  .admin-tabla td:nth-child(6)::before { content: "Acciones"; }
+
+  .admin-tabla td.admin-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    min-width: 0;
+    white-space: normal;
+    border-bottom: 0;
+  }
+
+  .admin-acciones button {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .admin-tabla td.admin-sin-registros {
+    display: block;
+    padding: 14px 4px !important;
+    text-align: center;
+    border: 0;
+  }
+
+  .admin-tabla td.admin-sin-registros::before {
+    content: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .admin-contenido {
+    padding: 20px 11px;
+  }
+
+  .admin-tabla tbody tr {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .admin-tabla td {
+    grid-template-columns: minmax(5.5rem, 0.38fr) minmax(0, 1fr);
+    gap: 6px;
+    font-size: 12px;
+  }
+}
